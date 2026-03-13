@@ -1,0 +1,4 @@
+# Data Directory
+Generated CSV files will be stored here.
+
+Run `python scripts/generate_data.py` to create sample data.

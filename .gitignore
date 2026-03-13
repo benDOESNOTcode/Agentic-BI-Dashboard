@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+.env.local
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+.pnp/
+.pnp.js
+
+# Build outputs
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data files
+data/*.csv
+data/*.parquet
+
+# Logs
+logs/
+*.log
+
+# Docker
+.docker/
+
+# Airflow
+airflow.db
+airflow-webserver.pid
+
+# Spark
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Secrets
+.env.production
+*.pem
+*.key
